@@ -340,10 +340,5 @@ hl.on("hyprland.start", function()
     hl.exec_cmd("wl-paste --type image --watch cliphist store")
     hl.exec_cmd("mpvpaper eDP-1 -o \"--loop\" /home/ernesto/media/wallpapers/static/blackhole.jpg")
     hl.exec_cmd("mpvpaper HDMI-A-1 -o \"--loop\" /home/ernesto/media/wallpapers/static/artemisII.png")
-end)
-
-hl.on("config.reloaded", function()
     hl.exec_cmd("wl-gammarelay")
 end)
-
-
